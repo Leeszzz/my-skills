@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "scenario_id": "1ba424f5-e449-468a-a414-0b2742aa80ab",
+  "skill_id": "b7459851-44f6-459d-943e-8a184842ed4c",
+  "sort_order": 9,
+  "tools": {
+    "codebuddy": true,
+    "deepseek_harness": true,
+    "opencode": true,
+    "workbuddy": true
+  }
+}
