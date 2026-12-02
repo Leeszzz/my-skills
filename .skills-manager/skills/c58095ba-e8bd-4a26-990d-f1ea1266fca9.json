@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c58095ba-e8bd-4a26-990d-f1ea1266fca9",
+  "path": "remotion-upgrade",
+  "path_key": "remotion-upgrade",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

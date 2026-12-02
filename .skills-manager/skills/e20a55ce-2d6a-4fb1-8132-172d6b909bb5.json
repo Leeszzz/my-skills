@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e20a55ce-2d6a-4fb1-8132-172d6b909bb5",
+  "path": "remotion-elements",
+  "path_key": "remotion-elements",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

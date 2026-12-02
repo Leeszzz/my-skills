@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7afbbcf1-d445-4ce2-805b-2d6f128a8892",
+  "path": "remotion-saas",
+  "path_key": "remotion-saas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

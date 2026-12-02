@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9919f28a-cefe-4f3f-a4a8-f4c11c6261c9",
+  "path": "remotion-best-practices",
+  "path_key": "remotion-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
