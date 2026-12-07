@@ -4,7 +4,9 @@
   "path": "remotion-markup",
   "path_key": "remotion-markup",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "remotion"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-markup",

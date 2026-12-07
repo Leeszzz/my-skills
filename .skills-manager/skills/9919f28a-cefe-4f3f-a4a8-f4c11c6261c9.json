@@ -4,7 +4,9 @@
   "path": "remotion-best-practices",
   "path_key": "remotion-best-practices",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "remotion"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-best-practices",

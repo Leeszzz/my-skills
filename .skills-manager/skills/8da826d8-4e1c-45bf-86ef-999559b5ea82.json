@@ -4,7 +4,9 @@
   "path": "remotion-studio",
   "path_key": "remotion-studio",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "remotion"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-studio",

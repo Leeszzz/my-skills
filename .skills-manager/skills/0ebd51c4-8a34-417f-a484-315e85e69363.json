@@ -4,7 +4,9 @@
   "path": "remotion-captions",
   "path_key": "remotion-captions",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "remotion"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-captions",

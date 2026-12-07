@@ -4,7 +4,9 @@
   "path": "remotion-saas",
   "path_key": "remotion-saas",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "remotion"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-saas",

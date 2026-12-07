@@ -4,7 +4,9 @@
   "path": "remotion-elements",
   "path_key": "remotion-elements",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "remotion"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-elements",

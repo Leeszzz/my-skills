@@ -4,7 +4,9 @@
   "path": "remotion-license",
   "path_key": "remotion-license",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "remotion"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-license",

@@ -4,7 +4,9 @@
   "path": "remotion-interactivity",
   "path_key": "remotion-interactivity",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "remotion"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-interactivity",

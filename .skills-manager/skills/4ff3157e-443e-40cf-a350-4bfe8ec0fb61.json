@@ -4,7 +4,9 @@
   "path": "remotion-maps",
   "path_key": "remotion-maps",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "remotion"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-maps",

@@ -4,7 +4,9 @@
   "path": "remotion-multimedia",
   "path_key": "remotion-multimedia",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "remotion"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-multimedia",
