@@ -4,9 +4,9 @@
   "skill_id": "66751dd3-97a9-482e-8c88-c26b9a9496ae",
   "sort_order": 2,
   "tools": {
-    "codebuddy": true,
-    "deepseek_harness": true,
-    "opencode": true,
-    "workbuddy": true
+    "codebuddy": false,
+    "deepseek_harness": false,
+    "opencode": false,
+    "workbuddy": false
   }
 }
